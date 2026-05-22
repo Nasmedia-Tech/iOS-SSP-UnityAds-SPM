@@ -37,7 +37,7 @@ let package = Package(
             name: "UnityAds",
             url:
                 "https://github.com/Unity-Technologies/unity-ads-ios/releases/download/4.16.4/UnityAds.zip",
-            checksum: "9b28b63d49f291db091ec317ed99eb302c294dfc5c27f954eb8ee7fd9b89c5f2"
+            checksum: "ddc08bb10f636d51c3fe3d73a38c937ea4b0e13c177dd661ad6826f1e72e8e69"
         )
     ]
 )
