@@ -14,7 +14,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/Nasmedia-Tech/iOS-SSP-Mediation-SPM.git",
-            from: "2.3.6"
+            from: "2.4.2"
         )
     ],
     targets: [
@@ -30,8 +30,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdMixerMediationUnityAdsBinary",
-            url: "https://github.com/Nasmedia-Tech/iOS-SSP-UnityAds-SPM/releases/download/1.1.0/AdMixerMediationUnityAds1.1.0.xcframework.zip",
-            checksum: "75ba69acbe27ded2731c889312d33a202ee8c382a18cb27c4420eacf630b8c32"
+            url: "https://github.com/Nasmedia-Tech/iOS-SSP-UnityAds-SPM/releases/download/1.1.1/AdMixerMediationUnityAds1.1.1.xcframework.zip",
+            checksum: "c2f1a2cfb67b0b70cff744911c02b9f0451ba0df74684ab3e211cafc3a8b0a4d"
         ),
         .binaryTarget(
             name: "UnityAds",
