@@ -30,8 +30,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdMixerMediationUnityAdsBinary",
-            url: "https://github.com/Nasmedia-Tech/iOS-SSP-UnityAds-SPM/releases/download/1.1.1/AdMixerMediationUnityAds1.1.1.xcframework.zip",
-            checksum: "c2f1a2cfb67b0b70cff744911c02b9f0451ba0df74684ab3e211cafc3a8b0a4d"
+            url: "https://github.com/Nasmedia-Tech/iOS-SSP-UnityAds-SPM/releases/download/1.1.2/AdMixerMediationUnityAds1.1.2.xcframework.zip",
+            checksum: "a9540a4563c22025a26e96ef010c84c681a6433d9f65b1ed81df49767c9c9a3e"
         ),
         .binaryTarget(
             name: "UnityAds",
